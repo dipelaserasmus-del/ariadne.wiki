@@ -1,0 +1,1 @@
+Παράγεται από το [`docs/manual`](https://github.com/dipelaserasmus-del/ariadne/tree/master/docs/manual): οι αλλαγές γίνονται εκεί, όχι εδώ. · Generated from [`docs/manual`](https://github.com/dipelaserasmus-del/ariadne/tree/master/docs/manual): change it there, not here.
